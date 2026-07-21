@@ -1,0 +1,302 @@
+{
+  "lead_id": "LEAD-2026-008",
+  "buyer_name": "Jennifer Walsh",
+  "contact_email": "[email protected]",
+  "contact_phone": "305-555-0612",
+  "channel": "website_form",
+  "received_at": "2026-06-20T10:15:00-04:00",
+  "buyer_summary": "The Walshes are a family of four (plus a dog) relocating from Chicago; the husband works remotely in finance and wants a home office, and they need a 4-bedroom house with a pool in Coconut Grove or Coral Gables, ideally near $1.2M and up to $1.4M.",
+  "profile": {
+    "lead_id": "LEAD-2026-008",
+    "buyer_name": "Jennifer Walsh",
+    "summary": "Family of four (plus a dog) relocating from Chicago; husband works remotely in finance and needs a home office. Wants a 4-bedroom house with a pool in Coconut Grove or Coral Gables, ideally around $1.2M, up to $1.4M.",
+    "neighborhoods": [
+      "Coconut Grove",
+      "Coral Gables"
+    ],
+    "property_types": [],
+    "beds_min": 4,
+    "baths_min": null,
+    "budget_min": null,
+    "budget_max": 1400000,
+    "budget_notes": "Ideally around $1.2M, can go up to about $1.4M",
+    "must_have_features": [
+      "Pool"
+    ],
+    "nice_to_have_features": [
+      "Home Office"
+    ],
+    "timeline": null,
+    "buyer_type": [
+      "family",
+      "relocation"
+    ],
+    "special_considerations": [
+      "Two young kids (8 and 6) and a golden retriever -- yard space likely matters",
+      "Husband works remotely full-time and wants a dedicated home office",
+      "Buyer mentioned school quality and may start a consulting business from home"
+    ],
+    "missing_info": [
+      "Preferred property type",
+      "Specific school priorities"
+    ],
+    "out_of_scope_requests": [],
+    "confidence": "high",
+    "security_flags": []
+  },
+  "top_matches": [
+    {
+      "listing_id": "MLS-100298",
+      "mls_number": "A80610004",
+      "address": "2470 Ponce de Leon Boulevard",
+      "neighborhood": "Coral Gables",
+      "price": 1458000,
+      "bedrooms": 4,
+      "bathrooms": 5.0,
+      "sqft": 2769,
+      "property_type": "Villa",
+      "listing_status": "Active",
+      "days_on_market": 38,
+      "features": [
+        "Home Office",
+        "Stainless Steel Appliances",
+        "Central AC",
+        "Terrace",
+        "Pool"
+      ],
+      "description": "Rare opportunity in Coral Gables! This villa offers home office, stainless steel appliances, central ac. Don't miss out.",
+      "score": 87.9,
+      "score_breakdown": {
+        "budget": 22.9,
+        "must_have_features": 30.0,
+        "nice_to_have_features": 5.0,
+        "beds_baths": 15.0,
+        "location": 10.0,
+        "freshness": 5.0
+      },
+      "reasons": [
+        {
+          "label": "Budget stretch",
+          "detail": "$1,458,000 vs. stated budget of $1,400,000"
+        },
+        {
+          "label": "Must-have features matched",
+          "detail": "Pool"
+        },
+        {
+          "label": "Nice-to-have features present",
+          "detail": "Home Office"
+        },
+        {
+          "label": "Bedroom count fits",
+          "detail": "4 bed vs. 4+ requested"
+        },
+        {
+          "label": "Neighborhood match",
+          "detail": "Coral Gables"
+        }
+      ],
+      "caveats": [
+        "$1,458,000 is 4% over the stated budget of $1,400,000 -- a stretch, not a hard match."
+      ],
+      "blurb": "Checks nearly every box -- 4 beds, a pool, a home office, Coral Gables -- but at $1,458,000 it runs about 4% over their stated $1.4M ceiling."
+    },
+    {
+      "listing_id": "MLS-100247",
+      "mls_number": "A89017236",
+      "address": "845 Alhambra Circle",
+      "neighborhood": "Coral Gables",
+      "price": 1469983,
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "sqft": 1800,
+      "property_type": "Single Family",
+      "listing_status": "Active",
+      "days_on_market": 45,
+      "features": [
+        "Pool",
+        "Updated Kitchen",
+        "Garage"
+      ],
+      "description": "Lovely single family in Coral Gables.",
+      "score": 72.9,
+      "score_breakdown": {
+        "budget": 20.4,
+        "must_have_features": 30.0,
+        "nice_to_have_features": 0.0,
+        "beds_baths": 7.5,
+        "location": 10.0,
+        "freshness": 5.0
+      },
+      "reasons": [
+        {
+          "label": "Budget stretch",
+          "detail": "$1,469,983 vs. stated budget of $1,400,000"
+        },
+        {
+          "label": "Must-have features matched",
+          "detail": "Pool"
+        },
+        {
+          "label": "Neighborhood match",
+          "detail": "Coral Gables"
+        }
+      ],
+      "caveats": [
+        "$1,469,983 is 5% over the stated budget of $1,400,000 -- a stretch, not a hard match.",
+        "3 bed is below the requested 4+."
+      ],
+      "blurb": "Coral Gables with a pool and room under budget, but only 3 beds against their stated 4-bedroom need."
+    },
+    {
+      "listing_id": "MLS-100040",
+      "mls_number": "A56189726",
+      "address": "9310 Lincoln Road",
+      "neighborhood": "Coral Gables",
+      "price": 1349000,
+      "bedrooms": 4,
+      "bathrooms": 4.0,
+      "sqft": 1861,
+      "property_type": "Multi-Family",
+      "listing_status": "Active",
+      "days_on_market": 126,
+      "features": [
+        "Pet Friendly",
+        "Solar Panels",
+        "Terrace"
+      ],
+      "description": "Rare opportunity in Coral Gables! This multi-family offers pet friendly, solar panels, terrace. Don't miss out.",
+      "score": 65.0,
+      "score_breakdown": {
+        "budget": 35.0,
+        "must_have_features": 0.0,
+        "nice_to_have_features": 0.0,
+        "beds_baths": 15.0,
+        "location": 10.0,
+        "freshness": 5.0
+      },
+      "reasons": [
+        {
+          "label": "Within budget",
+          "detail": "$1,349,000 vs. stated budget of $1,400,000"
+        },
+        {
+          "label": "Bedroom count fits",
+          "detail": "4 bed vs. 4+ requested"
+        },
+        {
+          "label": "Neighborhood match",
+          "detail": "Coral Gables"
+        }
+      ],
+      "caveats": [
+        "Missing requested feature(s): Pool"
+      ],
+      "blurb": "Meets the bedroom count and location in Coral Gables with budget to spare, but has no pool -- a stated must-have for the kids."
+    },
+    {
+      "listing_id": "MLS-100085",
+      "mls_number": "A49483865",
+      "address": "869 Meridian Avenue",
+      "neighborhood": "Coconut Grove",
+      "price": 1349000,
+      "bedrooms": 8,
+      "bathrooms": 5.0,
+      "sqft": 3965,
+      "property_type": "Multi-Family",
+      "listing_status": "Active",
+      "days_on_market": 56,
+      "features": [
+        "Gated Community",
+        "Stainless Steel Appliances",
+        "Boat Dock",
+        "Garden",
+        "Hurricane Impact Windows",
+        "Private Beach Access"
+      ],
+      "description": "Charming multi-family located in Coconut Grove. Highlights: gated community, stainless steel appliances, boat dock.",
+      "score": 65.0,
+      "score_breakdown": {
+        "budget": 35.0,
+        "must_have_features": 0.0,
+        "nice_to_have_features": 0.0,
+        "beds_baths": 15.0,
+        "location": 10.0,
+        "freshness": 5.0
+      },
+      "reasons": [
+        {
+          "label": "Within budget",
+          "detail": "$1,349,000 vs. stated budget of $1,400,000"
+        },
+        {
+          "label": "Bedroom count fits",
+          "detail": "8 bed vs. 4+ requested"
+        },
+        {
+          "label": "Neighborhood match",
+          "detail": "Coconut Grove"
+        }
+      ],
+      "caveats": [
+        "Missing requested feature(s): Pool"
+      ],
+      "blurb": "An 8-bed Coconut Grove multi-family well within budget -- likely more space/complexity than this family wants, and it has no pool."
+    },
+    {
+      "listing_id": "MLS-100102",
+      "mls_number": "A66936428",
+      "address": "504 Fisher Island Drive",
+      "neighborhood": "Coconut Grove",
+      "price": 1129000,
+      "bedrooms": 4,
+      "bathrooms": 3.5,
+      "sqft": 1844,
+      "property_type": "Townhouse",
+      "listing_status": "Active",
+      "days_on_market": 87,
+      "features": [
+        "Garage",
+        "Hardwood Floors",
+        "Wine Cellar"
+      ],
+      "description": "Charming townhouse located in Coconut Grove. Highlights: garage, hardwood floors, wine cellar.",
+      "score": 65.0,
+      "score_breakdown": {
+        "budget": 35.0,
+        "must_have_features": 0.0,
+        "nice_to_have_features": 0.0,
+        "beds_baths": 15.0,
+        "location": 10.0,
+        "freshness": 5.0
+      },
+      "reasons": [
+        {
+          "label": "Within budget",
+          "detail": "$1,129,000 vs. stated budget of $1,400,000"
+        },
+        {
+          "label": "Bedroom count fits",
+          "detail": "4 bed vs. 4+ requested"
+        },
+        {
+          "label": "Neighborhood match",
+          "detail": "Coconut Grove"
+        }
+      ],
+      "caveats": [
+        "Missing requested feature(s): Pool"
+      ],
+      "blurb": "A 4-bed Coconut Grove townhouse within budget, but again no pool."
+    }
+  ],
+  "no_match_reason": null,
+  "realtor_notes": [
+    "The single best-fitting property (MLS-100298) is slightly over their stated $1.4M ceiling -- worth finding out if that's a hard line or, like their $1.2M 'ideal' figure, has some flex.",
+    "Buyer's message included a lot of personal color (kids' names/ages, the dog, her sister, his job) that's nice context for rapport on the first call but was left out of the hard search criteria above.",
+    "Not specified by buyer: Preferred property type.",
+    "Not specified by buyer: Specific school priorities."
+  ],
+  "suggested_next_action": "Call Jennifer to confirm whether $1.4M is a hard ceiling, since the strongest match (MLS-100298) sits about $58K above it -- if there's any flex, lead with that property.",
+  "security_flags": []
+}

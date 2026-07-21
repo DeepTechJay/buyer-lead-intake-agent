@@ -1,0 +1,248 @@
+{
+  "lead_id": "LEAD-2026-012",
+  "buyer_name": "Michael Reeves",
+  "contact_email": "[email protected]",
+  "contact_phone": "305-555-0589",
+  "channel": "referral",
+  "received_at": "2026-06-20T16:18:00-04:00",
+  "buyer_summary": "Michael is an investor looking for cash-flowing multi-family or condo rentals across Miami-Dade, $500K-$900K per property, open to fixer-uppers, aiming to close on 2-3 properties within 6 months.",
+  "profile": {
+    "lead_id": "LEAD-2026-012",
+    "buyer_name": "Michael Reeves",
+    "summary": "Investor seeking cash-flowing rental properties (multi-family or condo) across Miami-Dade, $500K-$900K per property, open to properties needing work, aiming to close on 2-3 properties within 6 months.",
+    "neighborhoods": [],
+    "property_types": [
+      "Multi-Family",
+      "Condo"
+    ],
+    "beds_min": null,
+    "baths_min": null,
+    "budget_min": 500000,
+    "budget_max": 900000,
+    "budget_notes": null,
+    "must_have_features": [],
+    "nice_to_have_features": [],
+    "timeline": "Close on 2-3 properties over the next 6 months",
+    "buyer_type": [
+      "investor"
+    ],
+    "special_considerations": [
+      "Open to fixer-uppers -- condition/renovation scope should factor into which listings get surfaced",
+      "Looking to acquire multiple properties, not a single home"
+    ],
+    "missing_info": [
+      "Target neighborhoods",
+      "Target rental yield / cap rate -- the MLS export has no rent-estimate field",
+      "Financing vs. cash"
+    ],
+    "out_of_scope_requests": [],
+    "confidence": "medium",
+    "security_flags": []
+  },
+  "top_matches": [
+    {
+      "listing_id": "MLS-100002",
+      "mls_number": "A92048427",
+      "address": "7465 Michigan Avenue",
+      "neighborhood": "Edgewater",
+      "price": 635000,
+      "bedrooms": 4,
+      "bathrooms": 4.0,
+      "sqft": 2010,
+      "property_type": "Multi-Family",
+      "listing_status": "Active",
+      "days_on_market": 152,
+      "features": [
+        "Hardwood Floors",
+        "Gym",
+        "Terrace",
+        "Granite Countertops",
+        "Pet Friendly",
+        "Garage",
+        "Walk-in Closet"
+      ],
+      "description": "Luxurious multi-family in prestigious Edgewater. Comes with hardwood floors, gym, terrace. Ideal for remote workers.",
+      "score": 82.0,
+      "score_breakdown": {
+        "budget": 35.0,
+        "must_have_features": 18.0,
+        "nice_to_have_features": 3.0,
+        "beds_baths": 15.0,
+        "location": 6.0,
+        "freshness": 5.0
+      },
+      "reasons": [
+        {
+          "label": "Within budget",
+          "detail": "$635,000 vs. stated budget of $900,000"
+        }
+      ],
+      "caveats": [],
+      "blurb": "An Edgewater multi-family at $635K, comfortably inside his $500K-$900K range and a natural rental-conversion candidate."
+    },
+    {
+      "listing_id": "MLS-100008",
+      "mls_number": "A86868379",
+      "address": "6909 Bay Harbor Terrace",
+      "neighborhood": "North Miami",
+      "price": 382000,
+      "bedrooms": 5,
+      "bathrooms": 3.0,
+      "sqft": 2778,
+      "property_type": "Multi-Family",
+      "listing_status": "Active",
+      "days_on_market": 79,
+      "features": [
+        "Stainless Steel Appliances",
+        "High Ceilings",
+        "Balcony",
+        "Hardwood Floors",
+        "Wine Cellar"
+      ],
+      "description": "Charming multi-family located in North Miami. Highlights: stainless steel appliances, high ceilings, balcony.",
+      "score": 82.0,
+      "score_breakdown": {
+        "budget": 35.0,
+        "must_have_features": 18.0,
+        "nice_to_have_features": 3.0,
+        "beds_baths": 15.0,
+        "location": 6.0,
+        "freshness": 5.0
+      },
+      "reasons": [
+        {
+          "label": "Within budget",
+          "detail": "$382,000 vs. stated budget of $900,000"
+        }
+      ],
+      "caveats": [],
+      "blurb": "A North Miami multi-family at $382K -- note this is below his stated $500K floor, included only because multi-family inventory in range is thin; confirm he'd consider going lower."
+    },
+    {
+      "listing_id": "MLS-100020",
+      "mls_number": "A25492573",
+      "address": "8388 SW 27th Avenue",
+      "neighborhood": "Edgewater",
+      "price": 459000,
+      "bedrooms": 2,
+      "bathrooms": 1.0,
+      "sqft": 1250,
+      "property_type": "Condo",
+      "listing_status": "Active",
+      "days_on_market": 117,
+      "features": [
+        "Waterfront",
+        "Home Office",
+        "Boat Dock",
+        "Marble Floors",
+        "Pool"
+      ],
+      "description": "Charming condo located in Edgewater. Highlights: waterfront, home office, boat dock.",
+      "score": 82.0,
+      "score_breakdown": {
+        "budget": 35.0,
+        "must_have_features": 18.0,
+        "nice_to_have_features": 3.0,
+        "beds_baths": 15.0,
+        "location": 6.0,
+        "freshness": 5.0
+      },
+      "reasons": [
+        {
+          "label": "Within budget",
+          "detail": "$459,000 vs. stated budget of $900,000"
+        }
+      ],
+      "caveats": [],
+      "blurb": "An Edgewater condo at $459K -- also below his stated floor, similar caveat as above."
+    },
+    {
+      "listing_id": "MLS-100021",
+      "mls_number": "A75874779",
+      "address": "4448 Crandon Boulevard",
+      "neighborhood": "Wynwood",
+      "price": 502000,
+      "bedrooms": 2,
+      "bathrooms": 1.5,
+      "sqft": 1633,
+      "property_type": "Condo",
+      "listing_status": "Active",
+      "days_on_market": 35,
+      "features": [
+        "Waterfront",
+        "Pool",
+        "Wine Cellar",
+        "High Ceilings",
+        "Ocean View",
+        "Smart Home"
+      ],
+      "description": "Charming condo located in Wynwood. Highlights: waterfront, pool, wine cellar.",
+      "score": 82.0,
+      "score_breakdown": {
+        "budget": 35.0,
+        "must_have_features": 18.0,
+        "nice_to_have_features": 3.0,
+        "beds_baths": 15.0,
+        "location": 6.0,
+        "freshness": 5.0
+      },
+      "reasons": [
+        {
+          "label": "Within budget",
+          "detail": "$502,000 vs. stated budget of $900,000"
+        }
+      ],
+      "caveats": [],
+      "blurb": "A Wynwood condo at $502K, right at the bottom of his stated range."
+    },
+    {
+      "listing_id": "MLS-100035",
+      "mls_number": "A90973889",
+      "address": "9679 Coral Way",
+      "neighborhood": "Brickell",
+      "price": 521000,
+      "bedrooms": 1,
+      "bathrooms": 1.5,
+      "sqft": 1060,
+      "property_type": "Condo",
+      "listing_status": "Active",
+      "days_on_market": 35,
+      "features": [
+        "Wine Cellar",
+        "Granite Countertops",
+        "Pet Friendly",
+        "Balcony",
+        "Walk-in Closet"
+      ],
+      "description": "Beautiful condo in the heart of Brickell. Features include wine cellar, granite countertops, pet friendly. Perfect for urban living enthusiasts.",
+      "score": 82.0,
+      "score_breakdown": {
+        "budget": 35.0,
+        "must_have_features": 18.0,
+        "nice_to_have_features": 3.0,
+        "beds_baths": 15.0,
+        "location": 6.0,
+        "freshness": 5.0
+      },
+      "reasons": [
+        {
+          "label": "Within budget",
+          "detail": "$521,000 vs. stated budget of $900,000"
+        }
+      ],
+      "caveats": [],
+      "blurb": "A Brickell condo at $521K, comfortably inside range."
+    }
+  ],
+  "no_match_reason": null,
+  "realtor_notes": [
+    "Two of the five candidates (MLS-100008, MLS-100020) are priced below his stated $500K floor -- they're included because in-range multi-family inventory is limited, but confirm he's open to that price band before presenting them as 'in range.'",
+    "MLS data has no rent-estimate or cap-rate field, so none of these can be confirmed as 'cash-flowing' from this data alone -- pair with rent-comp data before presenting to Michael.",
+    "He wants to close on 2-3 properties within 6 months -- worth discussing all candidates together rather than one at a time, and asking about his target neighborhoods to narrow the citywide search.",
+    "Not specified by buyer: Target neighborhoods.",
+    "Not specified by buyer: Target rental yield / cap rate -- the MLS export has no rent-estimate field.",
+    "Not specified by buyer: Financing vs. cash."
+  ],
+  "suggested_next_action": "Send the shortlist as a portfolio discussion (not single-property pitches), and ask Michael for target neighborhoods and rent/cap-rate expectations so rental comps can be pulled before the next call.",
+  "security_flags": []
+}

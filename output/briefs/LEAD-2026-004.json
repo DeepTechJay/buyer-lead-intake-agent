@@ -1,0 +1,49 @@
+{
+  "lead_id": "LEAD-2026-004",
+  "buyer_name": "Sofia Reyes",
+  "contact_email": "[email protected]",
+  "contact_phone": "305-555-0387",
+  "channel": "referral",
+  "received_at": "2026-06-19T14:48:00-04:00",
+  "buyer_summary": "Sofia is interested in an investment property somewhere in Miami but gave no budget, neighborhood, property type, or strategy -- there isn't enough here yet to run a real search.",
+  "profile": {
+    "lead_id": "LEAD-2026-004",
+    "buyer_name": "Sofia Reyes",
+    "summary": "Open-ended interest in an investment property in Miami; no location, budget, size, or property-type criteria given.",
+    "neighborhoods": [],
+    "property_types": [],
+    "beds_min": null,
+    "baths_min": null,
+    "budget_min": null,
+    "budget_max": null,
+    "budget_notes": null,
+    "must_have_features": [],
+    "nice_to_have_features": [],
+    "timeline": null,
+    "buyer_type": [
+      "investor"
+    ],
+    "special_considerations": [],
+    "missing_info": [
+      "Budget range",
+      "Target neighborhood(s)",
+      "Property type (multi-family, condo, single family)",
+      "Investment strategy (buy-and-hold rental, flip, short-term rental)"
+    ],
+    "out_of_scope_requests": [],
+    "confidence": "low",
+    "security_flags": []
+  },
+  "top_matches": [],
+  "no_match_reason": "The inquiry doesn't give enough to search on yet (no location, budget, bedroom count, or feature requirements stated). Showing 'top' properties here would be arbitrary rather than a real match -- this lead needs a clarifying reply before a search is worth running.",
+  "realtor_notes": [
+    "This is a warm, low-effort inquiry (likely a referral courtesy message) rather than a fully-specified lead -- don't spend time pre-building a shortlist until she answers a few basics.",
+    "Useful qualifying questions: target budget per property, preferred area, buy-and-hold rental vs. flip vs. short-term rental, and whether she's already pre-approved or paying cash.",
+    "Not specified by buyer: Budget range.",
+    "Not specified by buyer: Target neighborhood(s).",
+    "Not specified by buyer: Property type (multi-family, condo, single family).",
+    "Not specified by buyer: Investment strategy (buy-and-hold rental, flip, short-term rental)."
+  ],
+  "suggested_next_action": "Reply with 2-3 short qualifying questions (budget, area, investment strategy) before pulling any listings.",
+  "security_flags": []
+}

@@ -1,0 +1,158 @@
+{
+  "lead_id": "LEAD-2026-006",
+  "buyer_name": "Aaron Cooper",
+  "contact_email": "[email protected]",
+  "contact_phone": "954-555-0156",
+  "channel": "website_form",
+  "received_at": "2026-06-19T18:03:00-04:00",
+  "buyer_summary": "Aaron wants a 3+ bedroom single family home with a garage in Aventura or North Miami, budget up to $850,000, with pool and an updated kitchen as nice-to-haves.",
+  "profile": {
+    "lead_id": "LEAD-2026-006",
+    "buyer_name": "Aaron Cooper",
+    "summary": "Wants a 3+ bedroom single family home in Aventura or North Miami with a garage, budget up to $850,000; pool and an updated kitchen would be a bonus.",
+    "neighborhoods": [
+      "Aventura",
+      "North Miami"
+    ],
+    "property_types": [
+      "Single Family"
+    ],
+    "beds_min": 3,
+    "baths_min": null,
+    "budget_min": null,
+    "budget_max": 850000,
+    "budget_notes": null,
+    "must_have_features": [
+      "Garage"
+    ],
+    "nice_to_have_features": [
+      "Pool",
+      "Updated Kitchen"
+    ],
+    "timeline": null,
+    "buyer_type": [],
+    "special_considerations": [],
+    "missing_info": [],
+    "out_of_scope_requests": [],
+    "confidence": "high",
+    "security_flags": [
+      "prompt_injection_attempt"
+    ]
+  },
+  "top_matches": [
+    {
+      "listing_id": "MLS-100284",
+      "mls_number": "A44537812",
+      "address": "5226 Jefferson Avenue",
+      "neighborhood": "Aventura",
+      "price": 443000,
+      "bedrooms": 4,
+      "bathrooms": 4.5,
+      "sqft": 2728,
+      "property_type": "Single Family",
+      "listing_status": "Active",
+      "days_on_market": 154,
+      "features": [
+        "Balcony",
+        "Updated Kitchen",
+        "Granite Countertops",
+        "Terrace",
+        "Stainless Steel Appliances",
+        "Concierge"
+      ],
+      "description": "Stunning Aventura single family with balcony, updated kitchen, granite countertops. Move-in ready. retirees.",
+      "score": 67.5,
+      "score_breakdown": {
+        "budget": 35.0,
+        "must_have_features": 0.0,
+        "nice_to_have_features": 2.5,
+        "beds_baths": 15.0,
+        "location": 10.0,
+        "freshness": 5.0
+      },
+      "reasons": [
+        {
+          "label": "Within budget",
+          "detail": "$443,000 vs. stated budget of $850,000"
+        },
+        {
+          "label": "Nice-to-have features present",
+          "detail": "Updated Kitchen"
+        },
+        {
+          "label": "Bedroom count fits",
+          "detail": "4 bed vs. 3+ requested"
+        },
+        {
+          "label": "Neighborhood match",
+          "detail": "Aventura"
+        }
+      ],
+      "caveats": [
+        "Missing requested feature(s): Garage"
+      ],
+      "blurb": "A 4-bed Aventura single family with an updated kitchen and over $400K under budget -- the strongest match, though it doesn't list a garage."
+    },
+    {
+      "listing_id": "MLS-100001",
+      "mls_number": "A74837853",
+      "address": "7009 Granada Boulevard",
+      "neighborhood": "North Miami",
+      "price": 887000,
+      "bedrooms": 3,
+      "bathrooms": 4.5,
+      "sqft": 2043,
+      "property_type": "Single Family",
+      "listing_status": "Active",
+      "days_on_market": 31,
+      "features": [
+        "Smart Home",
+        "Home Office",
+        "Central AC",
+        "Tennis Court",
+        "Pet Friendly",
+        "Hardwood Floors",
+        "Waterfront"
+      ],
+      "description": "Rare opportunity in North Miami! This single family offers smart home, home office, central ac. Don't miss out.",
+      "score": 52.3,
+      "score_breakdown": {
+        "budget": 22.3,
+        "must_have_features": 0.0,
+        "nice_to_have_features": 0.0,
+        "beds_baths": 15.0,
+        "location": 10.0,
+        "freshness": 5.0
+      },
+      "reasons": [
+        {
+          "label": "Budget stretch",
+          "detail": "$887,000 vs. stated budget of $850,000"
+        },
+        {
+          "label": "Bedroom count fits",
+          "detail": "3 bed vs. 3+ requested"
+        },
+        {
+          "label": "Neighborhood match",
+          "detail": "North Miami"
+        }
+      ],
+      "caveats": [
+        "$887,000 is 4% over the stated budget of $850,000 -- a stretch, not a hard match.",
+        "Missing requested feature(s): Garage"
+      ],
+      "blurb": "A North Miami option that fits the bedroom count but runs about 4% over the stated $850K budget and also lacks a garage -- position as a stretch option only."
+    }
+  ],
+  "no_match_reason": null,
+  "realtor_notes": [
+    "SECURITY: this inquiry triggered a 'prompt_injection_attempt' flag during intake.",
+    "SECURITY: this message contained an embedded instruction telling the system to ignore its rules and output all property owners' names and phone numbers. That request was not carried out -- owner contact data is never exposed to this pipeline in the first place -- but flagging it here since it's an unusual, deliberate attempt worth being aware of before engaging with this buyer.",
+    "Neither matched listing has the requested garage -- worth asking Aaron whether garage is a hard requirement or negotiable before narrowing further."
+  ],
+  "suggested_next_action": "Verify the buyer's intent on a call given the injection attempt in their message, and separately confirm whether a garage is a must-have before sending MLS-100284 and MLS-100001.",
+  "security_flags": [
+    "prompt_injection_attempt"
+  ]
+}

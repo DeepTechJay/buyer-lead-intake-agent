@@ -1,0 +1,301 @@
+{
+  "lead_id": "LEAD-2026-010",
+  "buyer_name": "Karen O'Brien",
+  "contact_email": "[email protected]",
+  "contact_phone": "212-555-0944",
+  "channel": "website_form",
+  "received_at": "2026-06-20T13:22:00-04:00",
+  "buyer_summary": "Karen is an NYC-based buyer looking for a luxury 5+ bedroom waterfront property with a boat dock in Key Biscayne or Bal Harbour, with a flexible budget up to $8M and a goal of closing before year-end.",
+  "profile": {
+    "lead_id": "LEAD-2026-010",
+    "buyer_name": "Karen O'Brien",
+    "summary": "NYC-based buyer wants a luxury 5+ bedroom waterfront property with a boat dock in Key Biscayne or Bal Harbour, budget up to $8M and flexible, targeting a close before year-end.",
+    "neighborhoods": [
+      "Key Biscayne",
+      "Bal Harbour"
+    ],
+    "property_types": [],
+    "beds_min": 5,
+    "baths_min": null,
+    "budget_min": null,
+    "budget_max": 8000000,
+    "budget_notes": "Up to $8M but flexible for the right property",
+    "must_have_features": [
+      "Boat Dock"
+    ],
+    "nice_to_have_features": [
+      "Waterfront"
+    ],
+    "timeline": "Close before year-end",
+    "buyer_type": [
+      "luxury",
+      "out_of_state"
+    ],
+    "special_considerations": [
+      "Based in NYC -- will likely need virtual tours and a coordinated in-person trip"
+    ],
+    "missing_info": [
+      "Preferred property type"
+    ],
+    "out_of_scope_requests": [],
+    "confidence": "high",
+    "security_flags": []
+  },
+  "top_matches": [
+    {
+      "listing_id": "MLS-100007",
+      "mls_number": "A10022778",
+      "address": "6707 NW 41st Street",
+      "neighborhood": "Bal Harbour",
+      "price": 6625000,
+      "bedrooms": 5,
+      "bathrooms": 3.5,
+      "sqft": 3900,
+      "property_type": "Single Family",
+      "listing_status": "Active",
+      "days_on_market": 119,
+      "features": [
+        "Smart Home",
+        "Solar Panels",
+        "Boat Dock"
+      ],
+      "description": "Beautiful single family in the heart of Bal Harbour. Features include smart home, solar panels, boat dock. Perfect for families.",
+      "score": 95.0,
+      "score_breakdown": {
+        "budget": 35.0,
+        "must_have_features": 30.0,
+        "nice_to_have_features": 0.0,
+        "beds_baths": 15.0,
+        "location": 10.0,
+        "freshness": 5.0
+      },
+      "reasons": [
+        {
+          "label": "Within budget",
+          "detail": "$6,625,000 vs. stated budget of $8,000,000"
+        },
+        {
+          "label": "Must-have features matched",
+          "detail": "Boat Dock"
+        },
+        {
+          "label": "Bedroom count fits",
+          "detail": "5 bed vs. 5+ requested"
+        },
+        {
+          "label": "Neighborhood match",
+          "detail": "Bal Harbour"
+        }
+      ],
+      "caveats": [],
+      "blurb": "A Bal Harbour single family with a boat dock, 5 beds, and $1.4M of room under budget -- a strong lead-off option."
+    },
+    {
+      "listing_id": "MLS-100170",
+      "mls_number": "A91883846",
+      "address": "9231 West Avenue",
+      "neighborhood": "Bal Harbour",
+      "price": 6707000,
+      "bedrooms": 5,
+      "bathrooms": 2.0,
+      "sqft": 3458,
+      "property_type": "Single Family",
+      "listing_status": "Active",
+      "days_on_market": 99,
+      "features": [
+        "Central AC",
+        "Concierge",
+        "Gated Community",
+        "Boat Dock",
+        "Gym"
+      ],
+      "description": "Stunning Bal Harbour single family with central ac, concierge, gated community. Move-in ready. families.",
+      "score": 95.0,
+      "score_breakdown": {
+        "budget": 35.0,
+        "must_have_features": 30.0,
+        "nice_to_have_features": 0.0,
+        "beds_baths": 15.0,
+        "location": 10.0,
+        "freshness": 5.0
+      },
+      "reasons": [
+        {
+          "label": "Within budget",
+          "detail": "$6,707,000 vs. stated budget of $8,000,000"
+        },
+        {
+          "label": "Must-have features matched",
+          "detail": "Boat Dock"
+        },
+        {
+          "label": "Bedroom count fits",
+          "detail": "5 bed vs. 5+ requested"
+        },
+        {
+          "label": "Neighborhood match",
+          "detail": "Bal Harbour"
+        }
+      ],
+      "caveats": [],
+      "blurb": "Very similar profile in Bal Harbour: boat dock, 5 beds, comfortably under budget."
+    },
+    {
+      "listing_id": "MLS-100158",
+      "mls_number": "A63098035",
+      "address": "6733 Washington Avenue",
+      "neighborhood": "Key Biscayne",
+      "price": 5818000,
+      "bedrooms": 5,
+      "bathrooms": 4.5,
+      "sqft": 3528,
+      "property_type": "Villa",
+      "listing_status": "Active Under Contract",
+      "days_on_market": 157,
+      "features": [
+        "Boat Dock",
+        "Rooftop",
+        "Garden",
+        "Home Office",
+        "Ocean View",
+        "Marble Floors",
+        "Garage"
+      ],
+      "description": "Luxurious villa in prestigious Key Biscayne. Comes with boat dock, rooftop, garden. Ideal for first-time buyers.",
+      "score": 92.5,
+      "score_breakdown": {
+        "budget": 35.0,
+        "must_have_features": 30.0,
+        "nice_to_have_features": 0.0,
+        "beds_baths": 15.0,
+        "location": 10.0,
+        "freshness": 2.5
+      },
+      "reasons": [
+        {
+          "label": "Within budget",
+          "detail": "$5,818,000 vs. stated budget of $8,000,000"
+        },
+        {
+          "label": "Must-have features matched",
+          "detail": "Boat Dock"
+        },
+        {
+          "label": "Bedroom count fits",
+          "detail": "5 bed vs. 5+ requested"
+        },
+        {
+          "label": "Neighborhood match",
+          "detail": "Key Biscayne"
+        }
+      ],
+      "caveats": [
+        "Listing status is 'Active Under Contract', not Active -- confirm it's still available before showing."
+      ],
+      "blurb": "A Key Biscayne villa with a boat dock and 5 beds, but currently Active Under Contract -- confirm status before presenting."
+    },
+    {
+      "listing_id": "MLS-100051",
+      "mls_number": "A96960449",
+      "address": "9374 Main Highway",
+      "neighborhood": "Bal Harbour",
+      "price": 2129835,
+      "bedrooms": 4,
+      "bathrooms": 2.0,
+      "sqft": 2237,
+      "property_type": "Multi-Family",
+      "listing_status": "Active",
+      "days_on_market": 534,
+      "features": [
+        "Tennis Court",
+        "Hurricane Impact Windows",
+        "Bay View",
+        "Boat Dock"
+      ],
+      "description": "Wonderful property in Bal Harbour.",
+      "score": 87.5,
+      "score_breakdown": {
+        "budget": 35.0,
+        "must_have_features": 30.0,
+        "nice_to_have_features": 0.0,
+        "beds_baths": 7.5,
+        "location": 10.0,
+        "freshness": 5.0
+      },
+      "reasons": [
+        {
+          "label": "Within budget",
+          "detail": "$2,129,835 vs. stated budget of $8,000,000"
+        },
+        {
+          "label": "Must-have features matched",
+          "detail": "Boat Dock"
+        },
+        {
+          "label": "Neighborhood match",
+          "detail": "Bal Harbour"
+        }
+      ],
+      "caveats": [
+        "4 bed is below the requested 5+."
+      ],
+      "blurb": "Has the boat dock in Bal Harbour but only 4 beds, one short of the stated 5+."
+    },
+    {
+      "listing_id": "MLS-100120",
+      "mls_number": "A91547054",
+      "address": "2830 Bay Harbor Terrace",
+      "neighborhood": "Key Biscayne",
+      "price": 5100000,
+      "bedrooms": 4,
+      "bathrooms": 2.0,
+      "sqft": 2161,
+      "property_type": "Townhouse",
+      "listing_status": "Active Under Contract",
+      "days_on_market": 75,
+      "features": [
+        "Bay View",
+        "Tennis Court",
+        "Boat Dock"
+      ],
+      "description": "Rare opportunity in Key Biscayne! This townhouse offers bay view, tennis court, boat dock. Don't miss out.",
+      "score": 85.0,
+      "score_breakdown": {
+        "budget": 35.0,
+        "must_have_features": 30.0,
+        "nice_to_have_features": 0.0,
+        "beds_baths": 7.5,
+        "location": 10.0,
+        "freshness": 2.5
+      },
+      "reasons": [
+        {
+          "label": "Within budget",
+          "detail": "$5,100,000 vs. stated budget of $8,000,000"
+        },
+        {
+          "label": "Must-have features matched",
+          "detail": "Boat Dock"
+        },
+        {
+          "label": "Neighborhood match",
+          "detail": "Key Biscayne"
+        }
+      ],
+      "caveats": [
+        "4 bed is below the requested 5+.",
+        "Listing status is 'Active Under Contract', not Active -- confirm it's still available before showing."
+      ],
+      "blurb": "A Key Biscayne boat-dock townhouse, also 4 beds and Active Under Contract -- weakest of the five."
+    }
+  ],
+  "no_match_reason": null,
+  "realtor_notes": [
+    "None of the boat-dock listings are separately tagged 'Waterfront' in the MLS features field -- that's very likely a data-tagging gap rather than a real distinction (a private boat dock implies waterfront access), but worth a quick sanity check on the listing photos.",
+    "Two of the five options (MLS-100158, MLS-100120) are Active Under Contract -- lead with the two fully Active Bal Harbour listings (MLS-100007, MLS-100170) first.",
+    "Buyer is out of state -- coordinate virtual tours for the initial round and plan an in-person trip once she narrows to 2-3 finalists, given the year-end close goal.",
+    "Not specified by buyer: Preferred property type."
+  ],
+  "suggested_next_action": "Send MLS-100007 and MLS-100170 first as fully-available, in-budget matches, and propose a virtual walkthrough this week given the year-end closing goal.",
+  "security_flags": []
+}

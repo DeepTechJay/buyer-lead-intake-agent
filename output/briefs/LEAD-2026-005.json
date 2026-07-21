@@ -1,0 +1,48 @@
+{
+  "lead_id": "LEAD-2026-005",
+  "buyer_name": "Robert Klein",
+  "contact_email": "[email protected]",
+  "contact_phone": "305-555-0498",
+  "channel": "website_form",
+  "received_at": "2026-06-19T16:21:00-04:00",
+  "buyer_summary": "Robert isn't asking for a new search -- he's already identified 1820 Bay Road (asking ~$1.25M) and wants offer-strategy advice and insight into the seller's motivation.",
+  "profile": {
+    "lead_id": "LEAD-2026-005",
+    "buyer_name": "Robert Klein",
+    "summary": "Already has a specific listing in mind (1820 Bay Road, asking ~$1.25M) and is asking whether to offer $950K and what the seller's motivation is.",
+    "neighborhoods": [],
+    "property_types": [],
+    "beds_min": null,
+    "baths_min": null,
+    "budget_min": null,
+    "budget_max": null,
+    "budget_notes": null,
+    "must_have_features": [],
+    "nice_to_have_features": [],
+    "timeline": null,
+    "buyer_type": [],
+    "special_considerations": [
+      "This is about one specific property he already found, not a new search"
+    ],
+    "missing_info": [
+      "Whether 1820 Bay Road matches a listing currently in our MLS feed"
+    ],
+    "out_of_scope_requests": [
+      "What offer price to submit",
+      "The seller's motivation / negotiating position"
+    ],
+    "confidence": "medium",
+    "security_flags": []
+  },
+  "top_matches": [],
+  "no_match_reason": "The inquiry doesn't give enough to search on yet (no location, budget, bedroom count, or feature requirements stated). Showing 'top' properties here would be arbitrary rather than a real match -- this lead needs a clarifying reply before a search is worth running.",
+  "realtor_notes": [
+    "Buyer is asking what to offer and about the seller's motivation -- both require a licensed agent's judgment and any non-public context the realtor may have, not something this intake tool should answer.",
+    "Confirm 1820 Bay Road matches a listing in our current MLS feed before the call so the realtor can speak to it directly (address alone wasn't enough to look it up automatically here).",
+    "Buyer asked for something outside this agent's scope: What offer price to submit. Needs a human response.",
+    "Buyer asked for something outside this agent's scope: The seller's motivation / negotiating position. Needs a human response.",
+    "Not specified by buyer: Whether 1820 Bay Road matches a listing currently in our MLS feed."
+  ],
+  "suggested_next_action": "Have the realtor call Robert directly to discuss offer strategy and pull any listing/comp history on 1820 Bay Road -- this needs a human conversation, not an automated reply.",
+  "security_flags": []
+}

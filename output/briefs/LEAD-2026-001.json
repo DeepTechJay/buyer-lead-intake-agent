@@ -1,0 +1,306 @@
+{
+  "lead_id": "LEAD-2026-001",
+  "buyer_name": "Marcus Thompson",
+  "contact_email": "[email protected]",
+  "contact_phone": "305-555-0142",
+  "channel": "website_form",
+  "received_at": "2026-06-19T09:14:00-04:00",
+  "buyer_summary": "Marcus is relocating to Miami for a new tech role and needs a 2-3BR condo in Brickell or Downtown with a gym and a city-view balcony, ideally closing in time for an August move-in.",
+  "profile": {
+    "lead_id": "LEAD-2026-001",
+    "buyer_name": "Marcus Thompson",
+    "summary": "Relocating to Miami for a new tech job; wants a 2-3BR condo in Brickell or Downtown Miami with a gym and a city-view balcony, needs to move in by August.",
+    "neighborhoods": [
+      "Brickell",
+      "Downtown Miami"
+    ],
+    "property_types": [
+      "Condo"
+    ],
+    "beds_min": 2,
+    "baths_min": null,
+    "budget_min": null,
+    "budget_max": 700000,
+    "budget_notes": null,
+    "must_have_features": [
+      "Gym",
+      "Balcony"
+    ],
+    "nice_to_have_features": [
+      "City View"
+    ],
+    "timeline": "Move-in needed by August",
+    "buyer_type": [
+      "relocation"
+    ],
+    "special_considerations": [
+      "Relocating for a new job -- likely time-pressured and may not have visited Miami in person yet"
+    ],
+    "missing_info": [
+      "Exact move-in date / any lease-end constraints at their current home"
+    ],
+    "out_of_scope_requests": [],
+    "confidence": "high",
+    "security_flags": []
+  },
+  "top_matches": [
+    {
+      "listing_id": "MLS-100261",
+      "mls_number": "A28058430",
+      "address": "4759 Hibiscus Drive",
+      "neighborhood": "Downtown Miami",
+      "price": 594000,
+      "bedrooms": 3,
+      "bathrooms": 3.0,
+      "sqft": 1992,
+      "property_type": "Condo",
+      "listing_status": "Active",
+      "days_on_market": 28,
+      "features": [
+        "Gym",
+        "Rooftop",
+        "Concierge",
+        "Gated Community",
+        "Bay View"
+      ],
+      "description": "Luxurious condo in prestigious Downtown Miami. Comes with gym, rooftop, concierge. Ideal for urban living enthusiasts.",
+      "score": 80.0,
+      "score_breakdown": {
+        "budget": 35.0,
+        "must_have_features": 15.0,
+        "nice_to_have_features": 0.0,
+        "beds_baths": 15.0,
+        "location": 10.0,
+        "freshness": 5.0
+      },
+      "reasons": [
+        {
+          "label": "Within budget",
+          "detail": "$594,000 vs. stated budget of $700,000"
+        },
+        {
+          "label": "Must-have features matched",
+          "detail": "Gym"
+        },
+        {
+          "label": "Bedroom count fits",
+          "detail": "3 bed vs. 2+ requested"
+        },
+        {
+          "label": "Neighborhood match",
+          "detail": "Downtown Miami"
+        }
+      ],
+      "caveats": [
+        "Missing requested feature(s): Balcony"
+      ],
+      "blurb": "Hits the core brief closely: 3 beds, a gym, and comfortably under budget at $594K in Downtown Miami. It's missing the requested balcony, so confirm outdoor space before booking a tour."
+    },
+    {
+      "listing_id": "MLS-100277",
+      "mls_number": "A15140967",
+      "address": "7267 Biscayne Boulevard #725",
+      "neighborhood": "Brickell",
+      "price": 648000,
+      "bedrooms": 3,
+      "bathrooms": 2.0,
+      "sqft": 1427,
+      "property_type": "Condo",
+      "listing_status": "Active",
+      "days_on_market": 133,
+      "features": [
+        "Concierge",
+        "Bay View",
+        "Gym",
+        "Stainless Steel Appliances"
+      ],
+      "description": "Rare opportunity in Brickell! This condo offers concierge, bay view, gym. Don't miss out.",
+      "score": 80.0,
+      "score_breakdown": {
+        "budget": 35.0,
+        "must_have_features": 15.0,
+        "nice_to_have_features": 0.0,
+        "beds_baths": 15.0,
+        "location": 10.0,
+        "freshness": 5.0
+      },
+      "reasons": [
+        {
+          "label": "Within budget",
+          "detail": "$648,000 vs. stated budget of $700,000"
+        },
+        {
+          "label": "Must-have features matched",
+          "detail": "Gym"
+        },
+        {
+          "label": "Bedroom count fits",
+          "detail": "3 bed vs. 2+ requested"
+        },
+        {
+          "label": "Neighborhood match",
+          "detail": "Brickell"
+        }
+      ],
+      "caveats": [
+        "Missing requested feature(s): Balcony"
+      ],
+      "blurb": "A Brickell condo with a gym, 3 beds, and $52K of room under budget. Like the first option, no balcony is listed -- worth a quick call to the listing agent to confirm."
+    },
+    {
+      "listing_id": "MLS-100035",
+      "mls_number": "A90973889",
+      "address": "9679 Coral Way",
+      "neighborhood": "Brickell",
+      "price": 521000,
+      "bedrooms": 1,
+      "bathrooms": 1.5,
+      "sqft": 1060,
+      "property_type": "Condo",
+      "listing_status": "Active",
+      "days_on_market": 35,
+      "features": [
+        "Wine Cellar",
+        "Granite Countertops",
+        "Pet Friendly",
+        "Balcony",
+        "Walk-in Closet"
+      ],
+      "description": "Beautiful condo in the heart of Brickell. Features include wine cellar, granite countertops, pet friendly. Perfect for urban living enthusiasts.",
+      "score": 72.5,
+      "score_breakdown": {
+        "budget": 35.0,
+        "must_have_features": 15.0,
+        "nice_to_have_features": 0.0,
+        "beds_baths": 7.5,
+        "location": 10.0,
+        "freshness": 5.0
+      },
+      "reasons": [
+        {
+          "label": "Within budget",
+          "detail": "$521,000 vs. stated budget of $700,000"
+        },
+        {
+          "label": "Must-have features matched",
+          "detail": "Balcony"
+        },
+        {
+          "label": "Neighborhood match",
+          "detail": "Brickell"
+        }
+      ],
+      "caveats": [
+        "Missing requested feature(s): Gym",
+        "1 bed is below the requested 2+."
+      ],
+      "blurb": "The only option with a balcony, but it's a 1-bed and has no gym, so it under-delivers on two of Marcus's three stated priorities."
+    },
+    {
+      "listing_id": "MLS-100273",
+      "mls_number": "A74819756",
+      "address": "9796 Alhambra Circle",
+      "neighborhood": "Downtown Miami",
+      "price": 539000,
+      "bedrooms": 2,
+      "bathrooms": 2.5,
+      "sqft": 1042,
+      "property_type": "Condo",
+      "listing_status": "Active",
+      "days_on_market": 25,
+      "features": [
+        "Walk-in Closet",
+        "Boat Dock",
+        "Granite Countertops",
+        "Wine Cellar",
+        "Central AC",
+        "Doorman",
+        "Waterfront"
+      ],
+      "description": "Beautiful condo in the heart of Downtown Miami. Features include walk-in closet, boat dock, granite countertops. Perfect for remote workers.",
+      "score": 65.0,
+      "score_breakdown": {
+        "budget": 35.0,
+        "must_have_features": 0.0,
+        "nice_to_have_features": 0.0,
+        "beds_baths": 15.0,
+        "location": 10.0,
+        "freshness": 5.0
+      },
+      "reasons": [
+        {
+          "label": "Within budget",
+          "detail": "$539,000 vs. stated budget of $700,000"
+        },
+        {
+          "label": "Bedroom count fits",
+          "detail": "2 bed vs. 2+ requested"
+        },
+        {
+          "label": "Neighborhood match",
+          "detail": "Downtown Miami"
+        }
+      ],
+      "caveats": [
+        "Missing requested feature(s): Gym, Balcony"
+      ],
+      "blurb": "A 2-bed Downtown unit within budget, but it has neither the gym nor the balcony -- a backup, not a strong lead."
+    },
+    {
+      "listing_id": "MLS-100267",
+      "mls_number": "A53302669",
+      "address": "1320 Main Highway",
+      "neighborhood": "Downtown Miami",
+      "price": 322000,
+      "bedrooms": 4,
+      "bathrooms": 1.0,
+      "sqft": 2186,
+      "property_type": "Condo",
+      "listing_status": "Pending",
+      "days_on_market": 147,
+      "features": [
+        "Hardwood Floors",
+        "Central AC",
+        "Private Beach Access",
+        "Walk-in Closet"
+      ],
+      "description": "Rare opportunity in Downtown Miami! This condo offers hardwood floors, central ac, private beach access. Don't miss out.",
+      "score": 60.0,
+      "score_breakdown": {
+        "budget": 35.0,
+        "must_have_features": 0.0,
+        "nice_to_have_features": 0.0,
+        "beds_baths": 15.0,
+        "location": 10.0,
+        "freshness": 0.0
+      },
+      "reasons": [
+        {
+          "label": "Within budget",
+          "detail": "$322,000 vs. stated budget of $700,000"
+        },
+        {
+          "label": "Bedroom count fits",
+          "detail": "4 bed vs. 2+ requested"
+        },
+        {
+          "label": "Neighborhood match",
+          "detail": "Downtown Miami"
+        }
+      ],
+      "caveats": [
+        "Missing requested feature(s): Gym, Balcony",
+        "Listing status is 'Pending', not Active -- confirm it's still available before showing."
+      ],
+      "blurb": "4 beds and well under budget, but it's currently Pending, has no gym or balcony, and only 1 bathroom -- include only as a long-shot backup."
+    }
+  ],
+  "no_match_reason": null,
+  "realtor_notes": [
+    "No single Active listing has both the gym and the balcony together within budget -- the two strongest options (MLS-100261, MLS-100277) each satisfy one of the two must-haves. Worth asking Marcus which he'd prioritize if forced to choose.",
+    "Move-in by August is a tight runway for a purchase closing -- confirm whether he's open to a short-term rental as a bridge if the ideal unit takes longer to close.",
+    "Not specified by buyer: Exact move-in date / any lease-end constraints at their current home."
+  ],
+  "suggested_next_action": "Call Marcus to confirm whether gym or balcony is the higher priority, then send MLS-100261 and MLS-100277 as the top two options today given the August timeline.",
+  "security_flags": []
+}

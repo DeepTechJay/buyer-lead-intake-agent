@@ -1,0 +1,55 @@
+{
+  "lead_id": "LEAD-2026-003",
+  "buyer_name": "Anonymous (form not filled)",
+  "contact_email": "[email protected]",
+  "contact_phone": null,
+  "channel": "website_form",
+  "received_at": "2026-06-19T13:05:00-04:00",
+  "buyer_summary": "This inquiry asks for a 4-bedroom, pool, ocean-view home in Downtown Miami or Brickell for $250,000 with a one-week timeline -- a combination that doesn't exist in current inventory at anywhere near that price.",
+  "profile": {
+    "lead_id": "LEAD-2026-003",
+    "buyer_name": "Anonymous (form not filled)",
+    "summary": "Wants a 4-bedroom home with a pool and ocean view in Downtown Miami or Brickell for $250,000, needing to move within a week.",
+    "neighborhoods": [
+      "Downtown Miami",
+      "Brickell"
+    ],
+    "property_types": [],
+    "beds_min": 4,
+    "baths_min": null,
+    "budget_min": null,
+    "budget_max": 250000,
+    "budget_notes": null,
+    "must_have_features": [
+      "Pool",
+      "Ocean View"
+    ],
+    "nice_to_have_features": [],
+    "timeline": "This week",
+    "buyer_type": [],
+    "special_considerations": [
+      "Buyer did not provide their name on the form",
+      "No phone number provided"
+    ],
+    "missing_info": [
+      "Buyer's actual name",
+      "Phone number",
+      "A realistic budget for these requirements -- comparable listings run well into 7 figures"
+    ],
+    "out_of_scope_requests": [],
+    "confidence": "low",
+    "security_flags": []
+  },
+  "top_matches": [],
+  "no_match_reason": "No listings in Downtown Miami, Brickell come close to the stated budget of $250,000. The cheapest comparable listing (MLS-100143, 2026 Ponce de Leon Boulevard) is $320,000. This is very likely a budget/expectations mismatch worth clarifying before searching further.",
+  "realtor_notes": [
+    "No listings come close: the cheapest comparable property in Downtown Miami/Brickell is $320,000 for a much smaller unit with none of the requested features -- realistic pricing for a 4BR/pool/ocean-view unit in that area starts well over $1M.",
+    "The lead is anonymous with no phone number and an urgent one-week timeline -- combined with the unrealistic budget, this has some hallmarks of a low-quality or mistaken submission (possible typo, e.g. $250K meant as a down payment).",
+    "Recommend verifying this is a genuine lead before investing search time.",
+    "Not specified by buyer: Buyer's actual name.",
+    "Not specified by buyer: Phone number.",
+    "Not specified by buyer: A realistic budget for these requirements -- comparable listings run well into 7 figures."
+  ],
+  "suggested_next_action": "Reply asking the buyer to confirm their name, phone number, and actual budget before running a property search -- the numbers as submitted aren't workable in this market.",
+  "security_flags": []
+}

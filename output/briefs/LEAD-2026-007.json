@@ -1,0 +1,189 @@
+{
+  "lead_id": "LEAD-2026-007",
+  "buyer_name": "Elena Vasquez",
+  "contact_email": "[email protected]",
+  "contact_phone": "305-555-0271",
+  "channel": "website_form",
+  "received_at": "2026-06-20T08:42:00-04:00",
+  "buyer_summary": "Elena is buying a 2-bedroom for her elderly, non-driving parents relocating from out of state, prioritizing single-story or elevator access and proximity to a pharmacy, grocery store, and medical care, under $600,000 in Aventura or Coral Gables.",
+  "profile": {
+    "lead_id": "LEAD-2026-007",
+    "buyer_name": "Elena Vasquez",
+    "summary": "Buying on behalf of elderly, non-driving parents moving from out of state; needs a 2BR that's single-story or has elevator access, close to a pharmacy/grocery/medical care, under $600,000, in Aventura or Coral Gables.",
+    "neighborhoods": [
+      "Aventura",
+      "Coral Gables"
+    ],
+    "property_types": [
+      "Condo"
+    ],
+    "beds_min": 2,
+    "baths_min": null,
+    "budget_min": null,
+    "budget_max": 600000,
+    "budget_notes": null,
+    "must_have_features": [],
+    "nice_to_have_features": [],
+    "timeline": null,
+    "buyer_type": [
+      "accessibility_purchase"
+    ],
+    "special_considerations": [
+      "Purchasing for elderly parents who don't drive -- proximity to daily needs and no-stairs access matter more than typical amenities"
+    ],
+    "missing_info": [
+      "Which specific buildings actually have elevators (not tracked in MLS data)",
+      "Walking distance from shortlisted buildings to a pharmacy, grocery store, and medical care"
+    ],
+    "out_of_scope_requests": [],
+    "confidence": "medium",
+    "security_flags": []
+  },
+  "top_matches": [
+    {
+      "listing_id": "MLS-100161",
+      "mls_number": "A29232735",
+      "address": "7504 Harbor Drive",
+      "neighborhood": "Aventura",
+      "price": 445000,
+      "bedrooms": 4,
+      "bathrooms": 2.0,
+      "sqft": 1979,
+      "property_type": "Condo",
+      "listing_status": "Active",
+      "days_on_market": 56,
+      "features": [
+        "Marble Floors",
+        "Pool",
+        "Home Office",
+        "Smart Home",
+        "Hurricane Impact Windows",
+        "Updated Kitchen"
+      ],
+      "description": "Rare opportunity in Aventura! This condo offers marble floors, pool, home office. Don't miss out.",
+      "score": 86.0,
+      "score_breakdown": {
+        "budget": 35.0,
+        "must_have_features": 18.0,
+        "nice_to_have_features": 3.0,
+        "beds_baths": 15.0,
+        "location": 10.0,
+        "freshness": 5.0
+      },
+      "reasons": [
+        {
+          "label": "Within budget",
+          "detail": "$445,000 vs. stated budget of $600,000"
+        },
+        {
+          "label": "Bedroom count fits",
+          "detail": "4 bed vs. 2+ requested"
+        },
+        {
+          "label": "Neighborhood match",
+          "detail": "Aventura"
+        }
+      ],
+      "caveats": [],
+      "blurb": "An Aventura condo well under budget with 4 bedrooms (more space than needed, but often means single-level living within the unit) -- a solid candidate pending elevator/accessibility confirmation."
+    },
+    {
+      "listing_id": "MLS-100281",
+      "mls_number": "A66434872",
+      "address": "8411 Harbor Drive",
+      "neighborhood": "Aventura",
+      "price": 452000,
+      "bedrooms": 4,
+      "bathrooms": 1.5,
+      "sqft": 2100,
+      "property_type": "Condo",
+      "listing_status": "Active",
+      "days_on_market": 71,
+      "features": [
+        "Tennis Court",
+        "Rooftop",
+        "Terrace",
+        "Boat Dock"
+      ],
+      "description": "Stunning Aventura condo with tennis court, rooftop, terrace. Move-in ready. families.",
+      "score": 86.0,
+      "score_breakdown": {
+        "budget": 35.0,
+        "must_have_features": 18.0,
+        "nice_to_have_features": 3.0,
+        "beds_baths": 15.0,
+        "location": 10.0,
+        "freshness": 5.0
+      },
+      "reasons": [
+        {
+          "label": "Within budget",
+          "detail": "$452,000 vs. stated budget of $600,000"
+        },
+        {
+          "label": "Bedroom count fits",
+          "detail": "4 bed vs. 2+ requested"
+        },
+        {
+          "label": "Neighborhood match",
+          "detail": "Aventura"
+        }
+      ],
+      "caveats": [],
+      "blurb": "Similar profile to the first option: Aventura, well under budget, condo-style single-level living -- another strong candidate to confirm accessibility details on."
+    },
+    {
+      "listing_id": "MLS-100183",
+      "mls_number": "A75360192",
+      "address": "5282 Michigan Avenue",
+      "neighborhood": "Aventura",
+      "price": 380000,
+      "bedrooms": 0,
+      "bathrooms": 2.0,
+      "sqft": 452,
+      "property_type": "Condo",
+      "listing_status": "Pending",
+      "days_on_market": 75,
+      "features": [
+        "Tennis Court",
+        "Solar Panels",
+        "Terrace",
+        "Rooftop"
+      ],
+      "description": "Luxurious condo in prestigious Aventura. Comes with tennis court, solar panels, terrace. Ideal for first-time buyers.",
+      "score": 66.0,
+      "score_breakdown": {
+        "budget": 35.0,
+        "must_have_features": 18.0,
+        "nice_to_have_features": 3.0,
+        "beds_baths": 0.0,
+        "location": 10.0,
+        "freshness": 0.0
+      },
+      "reasons": [
+        {
+          "label": "Within budget",
+          "detail": "$380,000 vs. stated budget of $600,000"
+        },
+        {
+          "label": "Neighborhood match",
+          "detail": "Aventura"
+        }
+      ],
+      "caveats": [
+        "0 bed is below the requested 2+.",
+        "Listing status is 'Pending', not Active -- confirm it's still available before showing."
+      ],
+      "blurb": "Listed as a studio (0 bedrooms) and currently Pending, so it falls short on bedroom count and availability -- likely not worth showing."
+    }
+  ],
+  "no_match_reason": null,
+  "realtor_notes": [
+    "MLS data has no field for elevator access, single-story layout, or walking distance to pharmacies/grocery/medical -- all condo listings are shown as plausible candidates, but each needs a direct call to the building or listing agent to confirm true accessibility before Elena's parents view anything.",
+    "This is a sensitive purchase (accessibility needs for elderly parents) -- recommend a more detailed intake call rather than relying on the written inquiry alone.",
+    "Not specified by buyer: Which specific buildings actually have elevators (not tracked in MLS data).",
+    "Not specified by buyer: Walking distance from shortlisted buildings to a pharmacy, grocery store, and medical care."
+  ],
+  "suggested_next_action": "Call Elena to gather accessibility specifics (stairs tolerance, mobility aids, walking distance needs), then confirm elevator/ground-floor availability on MLS-100161 and MLS-100281 directly with the listing agents before sharing them.",
+  "security_flags": []
+}
